@@ -406,4 +406,6 @@ firmware-specific snapshot or timeline behavior on real hardware.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+The upstream application and contributions submitted to it under [MIT](LICENSE)
+keep those terms. [MITNC-1.0](LICENSE.mdbro) covers original changes owned by
+mdbro and specific to this fork, starting with this notice.

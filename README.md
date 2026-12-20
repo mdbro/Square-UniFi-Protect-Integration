@@ -1,5 +1,7 @@
 # Square × UniFi Protect Integration
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE) · [Original changes by mdbro in this fork](LICENSE.mdbro) · [Upstream MIT license](LICENSE)
+
 This standalone companion app links **Square POS transactions** to **UniFi
 Protect camera footage**. It approximates the transaction-to-video workflow of
 UniFi Protect's native Shopify integration, but it does not install a Square
